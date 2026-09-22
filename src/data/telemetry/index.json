@@ -1,0 +1,66 @@
+[
+  {
+    "file": "2024_monza_ver.json",
+    "label": "Monza 2024 \u2014 Verstappen",
+    "year": 2024,
+    "race": "Monza",
+    "driver": "VER",
+    "lapTime": 81.745
+  },
+  {
+    "file": "2024_monaco_lec.json",
+    "label": "Monaco 2024 \u2014 Leclerc",
+    "year": 2024,
+    "race": "Monaco",
+    "driver": "LEC",
+    "lapTime": 75.162
+  },
+  {
+    "file": "2024_silverstone_nor.json",
+    "label": "Silverstone 2024 \u2014 Norris",
+    "year": 2024,
+    "race": "Silverstone",
+    "driver": "NOR",
+    "lapTime": 89.262
+  },
+  {
+    "file": "2023_spa_ver.json",
+    "label": "Spa 2023 \u2014 Verstappen",
+    "year": 2023,
+    "race": "Spa",
+    "driver": "VER",
+    "lapTime": 76.33
+  },
+  {
+    "file": "2024_japan_ham.json",
+    "label": "Suzuka 2024 \u2014 Hamilton",
+    "year": 2024,
+    "race": "Japan",
+    "driver": "HAM",
+    "lapTime": 93.952
+  },
+  {
+    "file": "2021_abu_dhabi_ver.json",
+    "label": "Abu Dhabi 2021 \u2014 Verstappen",
+    "year": 2021,
+    "race": "Abu Dhabi",
+    "driver": "VER",
+    "lapTime": 86.103
+  },
+  {
+    "file": "2024_brazil_nor.json",
+    "label": "Brazil 2024 \u2014 Norris",
+    "year": 2024,
+    "race": "Brazil",
+    "driver": "NOR",
+    "lapTime": 81.517
+  },
+  {
+    "file": "2024_singapore_rus.json",
+    "label": "Singapore 2024 \u2014 Russell",
+    "year": 2024,
+    "race": "Singapore",
+    "driver": "RUS",
+    "lapTime": 97.047
+  }
+]
