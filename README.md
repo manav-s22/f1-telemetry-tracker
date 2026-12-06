@@ -4,7 +4,7 @@ A React-based dashboard for exploring Formula 1 data — driver and constructor 
 
 ## Features
 
-- Driver and constructor standings by season (1994–2024)
+- Driver and constructor standings by season (1994–2026)
 - Full race results for any race in a selected season
 - Head-to-head lap time comparison between two drivers, visualized as a line chart
 - Handles incomplete data gracefully (e.g. drivers who retired mid-race)
